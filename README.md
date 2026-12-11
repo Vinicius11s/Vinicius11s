@@ -6,10 +6,6 @@
 
 <table>
   <tr>
-    <td width="44" align="center"><img src="https://fivextecnologia.com.br/icon.svg" width="26" /></td>
-    <td><b>Sócio-proprietário da <a href="https://fivextecnologia.com.br/">FiveX Tecnologia</a></b> — sistemas sob medida, SaaS e automação</td>
-  </tr>
-  <tr>
     <td align="center"><img src="https://app.melhoresferramentas.ai/icon.png" width="26" /></td>
     <td><b>Infra &amp; DevOps na RaioX Preditivo</b> — responsável por todo o deploy e infraestrutura das plataformas</td>
   </tr>
