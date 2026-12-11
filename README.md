@@ -61,15 +61,6 @@
       <a href="https://portal.unimedprudente.com.br/credenciamentomedico/"><sub>portal.unimedprudente.com.br ↗</sub></a>
       <br/><br/>
     </td>
-        <td width="33%" align="center" valign="top">
-      <br/>
-      <a href="https://comandaxis.com.br/"><img src="https://crm.fivextecnologia.com.br/marca/logo/c7261b26-a5a6-45fc-928e-d8423efda75a.png&sz=128" height="64" /></a>
-      <h3><a href="https://comandaxis.com.br">ComandaXis</a></h3>
-      <img src="https://img.shields.io/badge/Desenvolvedor-8957e5?style=flat-square" />
-      <p><sub>Cardápio digital e gestão completa para seu estabelecimento</sub></p>
-      <a href="https://comandaxis.com.br"><sub>portal.unimedprudente.com.br ↗</sub></a>
-      <br/><br/>
-    </td>
   </tr>
 </table>
 
