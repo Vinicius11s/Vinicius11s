@@ -97,12 +97,8 @@
 <table>
   <tr>
     <td><img src="https://api.iconify.design/logos/docker-icon.svg" height="20" align="center" />&nbsp; Docker</td>
-    <td><img src="https://api.iconify.design/simple-icons/coolify.svg?color=%236B16ED" height="20" align="center" />&nbsp; Coolify</td>
-    <td><img src="https://api.iconify.design/simple-icons/traefikproxy.svg?color=%2324A1C1" height="20" align="center" />&nbsp; Traefik</td>
-    <td><img src="https://api.iconify.design/logos/nginx.svg" height="20" align="center" />&nbsp; Nginx</td>
   </tr>
   <tr>
-    <td><img src="https://api.iconify.design/logos/linux-tux.svg" height="20" align="center" />&nbsp; Linux</td>
     <td><img src="https://api.iconify.design/logos/cloudflare-icon.svg" height="20" align="center" />&nbsp; Cloudflare</td>
     <td><img src="https://api.iconify.design/logos/github-actions.svg" height="20" align="center" />&nbsp; GitHub Actions</td>
     <td><img src="https://api.iconify.design/logos/git-icon.svg" height="20" align="center" />&nbsp; Git</td>
@@ -119,9 +115,6 @@
     <td><img src="https://api.iconify.design/logos/whatsapp-icon.svg" height="20" align="center" />&nbsp; WhatsApp API</td>
   </tr>
   <tr>
-    <td><img src="https://api.iconify.design/logos/claude-icon.svg" height="20" align="center" />&nbsp; Claude</td>
-    <td><img src="https://api.iconify.design/simple-icons/googlegemini.svg?color=%238E75B2" height="20" align="center" />&nbsp; Gemini</td>
-    <td></td>
     <td></td>
   </tr>
 </table>
