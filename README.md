@@ -32,8 +32,6 @@
       <a href="https://primejuris.com.br/login"><sub>primejuris.com.br ↗</sub></a>
       <br/><br/>
     </td>
-  </tr>
-  <tr>
     <td width="33%" align="center" valign="top">
       <br/>
       <a href="https://satoradar.melhoresferramentas.ai/"><img src="https://satoradar.melhoresferramentas.ai/icon.png" height="64" /></a>
@@ -51,7 +49,9 @@
       <p><sub>Todas as ferramentas do trader em um só lugar. Cuido de todo o deploy.</sub></p>
       <a href="https://app.melhoresferramentas.ai/"><sub>app.melhoresferramentas.ai ↗</sub></a>
       <br/><br/>
-    </td>
+  </td>
+  </tr>
+  <tr>
     <td width="33%" align="center" valign="top">
       <br/>
       <a href="https://portal.unimedprudente.com.br/credenciamentomedico/"><img src="https://www.google.com/s2/favicons?domain=unimedprudente.com.br&sz=128" height="64" /></a>
@@ -63,7 +63,7 @@
     </td>
         <td width="33%" align="center" valign="top">
       <br/>
-      <a href="https://comandaxis.com.br/"><img src="[https://www.google.com/s2/favicons?domain=unimedprudente.com.br](https://gestao.fivextecnologia.com.br/assets/logoBorboletaPng---faMOqS.png&sz=128" height="64" /></a>
+      <a href="https://comandaxis.com.br/"><img src="https://crm.fivextecnologia.com.br/marca/logo/c7261b26-a5a6-45fc-928e-d8423efda75a.png&sz=128" height="64" /></a>
       <h3><a href="https://comandaxis.com.br">ComandaXis</a></h3>
       <img src="https://img.shields.io/badge/Desenvolvedor-8957e5?style=flat-square" />
       <p><sub>Cardápio digital e gestão completa para seu estabelecimento</sub></p>
