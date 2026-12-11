@@ -6,12 +6,8 @@
 
 <table>
   <tr>
-    <td align="center"><img src="https://app.melhoresferramentas.ai/icon.png" width="26" /></td>
-    <td><b>Infra &amp; DevOps na RaioX Preditivo</b> — responsável por todo o deploy e infraestrutura das plataformas</td>
-  </tr>
-  <tr>
     <td align="center"><img src="https://www.google.com/s2/favicons?domain=unimedprudente.com.br&sz=128" width="26" /></td>
-    <td><b>Desenvolvedor na Unimed Presidente Prudente</b> — time de Desenvolvimento &amp; Dados: automações, integrações e sistemas internos</td>
+    <td><b>Desenvolvedor na Unimed Presidente Prudente</b> — time de Desenvolvimento: automações, integrações e sistemas internos</td>
   </tr>
   <tr>
     <td align="center"><img src="https://api.iconify.design/lucide/bot.svg?color=%235b8cff" width="24" /></td>
