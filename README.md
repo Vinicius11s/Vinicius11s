@@ -25,29 +25,11 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <br/>
-      <a href="https://fivextecnologia.com.br/"><img src="https://fivextecnologia.com.br/icon.svg" height="64" /></a>
-      <h3><a href="https://fivextecnologia.com.br/">FiveX Tecnologia</a></h3>
-      <img src="https://img.shields.io/badge/Propriet%C3%A1rio-1f5bff?style=flat-square" />
-      <p><sub>Empresa de tecnologia: sistemas web, mobile e automações sob medida.</sub></p>
-      <a href="https://fivextecnologia.com.br/"><sub>fivextecnologia.com.br ↗</sub></a>
-      <br/><br/>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <br/>
       <a href="https://primejuris.com.br/login"><img src="https://www.google.com/s2/favicons?domain=primejuris.com.br&sz=128" height="64" /></a>
       <h3><a href="https://primejuris.com.br/login">PrimeJuris</a></h3>
       <img src="https://img.shields.io/badge/Propriet%C3%A1rio-1f5bff?style=flat-square" /> <img src="https://img.shields.io/badge/DevOps-2ea043?style=flat-square" />
       <p><sub>Plataforma para advogados. Cuido de todo o deploy.</sub></p>
       <a href="https://primejuris.com.br/login"><sub>primejuris.com.br ↗</sub></a>
-      <br/><br/>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <br/>
-      <a href="https://zapcontrol.com.br/"><img src="https://www.google.com/s2/favicons?domain=zapcontrol.com.br&sz=128" height="64" /></a>
-      <h3><a href="https://zapcontrol.com.br/">ZapControl</a></h3>
-      <img src="https://img.shields.io/badge/Propriet%C3%A1rio-1f5bff?style=flat-square" /> <img src="https://img.shields.io/badge/DevOps-2ea043?style=flat-square" />
-      <p><sub>Gestão e automação de atendimento no WhatsApp. Cuido de todo o deploy.</sub></p>
-      <a href="https://zapcontrol.com.br/"><sub>zapcontrol.com.br ↗</sub></a>
       <br/><br/>
     </td>
   </tr>
@@ -76,6 +58,15 @@
       <h3><a href="https://portal.unimedprudente.com.br/credenciamentomedico/">Credenciamento Médico</a></h3>
       <img src="https://img.shields.io/badge/Desenvolvedor-8957e5?style=flat-square" />
       <p><sub>Portal de credenciamento médico da Unimed Presidente Prudente.</sub></p>
+      <a href="https://portal.unimedprudente.com.br/credenciamentomedico/"><sub>portal.unimedprudente.com.br ↗</sub></a>
+      <br/><br/>
+    </td>
+        <td width="33%" align="center" valign="top">
+      <br/>
+      <a href="https://comandaxis.com.br/"><img src="[https://www.google.com/s2/favicons?domain=unimedprudente.com.br](https://gestao.fivextecnologia.com.br/assets/logoBorboletaPng---faMOqS.png&sz=128" height="64" /></a>
+      <h3><a href="https://comandaxis.com.br">ComandaXis</a></h3>
+      <img src="https://img.shields.io/badge/Desenvolvedor-8957e5?style=flat-square" />
+      <p><sub>Cardápio digital e gestão completa para seu estabelecimento</sub></p>
       <a href="https://portal.unimedprudente.com.br/credenciamentomedico/"><sub>portal.unimedprudente.com.br ↗</sub></a>
       <br/><br/>
     </td>
